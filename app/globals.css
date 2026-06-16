@@ -3,13 +3,18 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --cream: #F3EEE8;
+  --warm-charcoal: #1F1C15;
+  --gold: #AE8B57;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-montserrat);
+  --color-cream: #F3EEE8;
+  --color-warm-charcoal: #1F1C15;
+  --color-gold: #AE8B57;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -23,4 +28,14 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.text-cream {
+  color: var(--cream);
+}
+.text-warm-charcoal {
+  color: var(--warm-charcoal);
+}
+.text-gold {
+  color: var(--gold);
 }
